@@ -1,0 +1,12 @@
+vlans:
+  - vlan_id: 10
+    name: MANAGEMENT
+
+  - vlan_id: 20
+    name: EMPLOYEE
+
+  - vlan_id: 50
+    name: CCTV
+
+  - vlan_id: 500
+    name: VOICE

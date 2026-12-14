@@ -1,0 +1,5 @@
+
+hostname,device_type,vendor,model,management_ip,port,status
+UCG-MAX,router,ubiquiti,UCG-MAX,192.168.1.1,443,active
+SW-01,switch,ruijie,RG-ES210GS-P,,,pending
+AP-01,access_point,ubiquiti,U6-Pro,192.168.1.160,22,discovered

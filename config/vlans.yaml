@@ -1,0 +1,13 @@
+
+vlans:
+  - vlan_id: 10
+    name: MANAGEMENT
+
+  - vlan_id: 20
+    name: STAFF
+
+  - vlan_id: 30
+    name: GUEST
+
+  - vlan_id: 40
+    name: VOICE

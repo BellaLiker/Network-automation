@@ -1,0 +1,24 @@
+devices:
+  - hostname: HO-RTR-01
+    vendor: mikrotik
+    platform: routeros
+    site: Head-Office
+    management_ip: 192.168.42.128
+    environment: LAB
+    enabled: false
+
+  - hostname: OFF2-RTR-01
+    vendor: mikrotik
+    platform: routeros
+    site: Office-2
+    management_ip: 192.0.2.21
+    environment: LAB
+    enabled: false
+
+  - hostname: OFF3-RTR-01
+    vendor: mikrotik
+    platform: routeros
+    site: Office-3
+    management_ip: 192.0.2.31
+    environment: LAB
+    enabled: false

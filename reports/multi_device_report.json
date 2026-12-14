@@ -1,0 +1,40 @@
+{
+    "collected_at": "2026-12-14T11:38:49.995855+07:00",
+    "total_devices": 5,
+    "successful": 1,
+    "failed": 2,
+    "skipped": 2,
+    "results": [
+        {
+            "inventory_hostname": "HO-RTR-01",
+            "status": "SUCCESS",
+            "hostname": "HO-RTR-01",
+            "management_ip": "192.168.42.128",
+            "data": {
+                "identity": "name: CHR",
+                "resources": "uptime: 2h23m49s                                \n                  version: 7.25.3                                  \n               build-time: 2026-12-07 12:09:26                     \n          minimum-version: 7.1                                     \n              free-memory: 247.3MiB                                \n             total-memory: 512.0MiB                                \n                      cpu: Intel(R)                                \n                cpu-count: 1                                       \n            cpu-frequency: 2112MHz                                 \n                 cpu-load: 1%                                      \n           free-hdd-space: 69.1MiB                                 \n          total-hdd-space: 89.2MiB                                 \n  write-sect-since-reboot: 808                                     \n         write-sect-total: 808                                     \n        architecture-name: x86_64                                  \n               board-name: CHR VMware, Inc. VMware Virtual Platform\n                 platform: MikroTik",
+                "interfaces": "Flags: R - RUNNING\nColumns: NAME, TYPE, ACTUAL-MTU, MAC-ADDRESS\n#   NAME    TYPE      ACTUAL-MTU  MAC-ADDRESS      \n0 R ether1  ether           1500  00:0C:29:C1:F6:51\n1 R lo      loopback       65536  00:00:00:00:00:00"
+            }
+        },
+        {
+            "inventory_hostname": "HO-SW-01",
+            "status": "SKIPPED",
+            "reason": "Unsupported device platform"
+        },
+        {
+            "inventory_hostname": "HO-AP-01",
+            "status": "SKIPPED",
+            "reason": "Unsupported device platform"
+        },
+        {
+            "inventory_hostname": "OFF2-RTR-01",
+            "status": "FAILED",
+            "reason": "Connection timeout"
+        },
+        {
+            "inventory_hostname": "OFF3-RTR-01",
+            "status": "FAILED",
+            "reason": "Connection timeout"
+        }
+    ]
+}

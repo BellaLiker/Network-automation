@@ -1,0 +1,18 @@
+company:
+  name: Example Enterprise
+  environment: LAB
+
+network:
+  management_vlan: 10
+  staff_vlan: 20
+  guest_vlan: 30
+
+security:
+  ssh_enabled: true
+  telnet_enabled: true
+  require_backup_before_change: true
+  require_approval: true
+
+automation:
+  dry_run_by_default: true
+  allow_production_changes: false
