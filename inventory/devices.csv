@@ -3,4 +3,4 @@ HO-RTR-01,Head-Office,router,mikrotik,routeros,192.168.42.128,22,LAB,true
 HO-SW-01,Head-Office,switch,cisco,ios,192.0.2.11,22,LAB,true
 HO-AP-01,Head-Office,access_point,unifi,controller,192.0.2.12,22,LAB,false
 OFF2-RTR-01,Office-2,router,mikrotik,routeros,192.0.2.21,22,LAB,true
-OFF3-RTR-01,Office-3,router,mikrotik,routeros,192.0.2.31,77777,LAB,true
+OFF3-RTR-01,Office-3,router,mikrotik,routeros,192.0.2.31,22,LAB,true
